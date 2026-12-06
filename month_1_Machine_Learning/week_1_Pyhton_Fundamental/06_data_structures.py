@@ -49,3 +49,16 @@ print(game.get("name"))
 print(game.keys())
 print(game.values())
 print(game.items())
+print()
+
+# Latihan List
+games = ["Minecraft", "GTA V", "Valorant", "Dota 2"]
+print(games[0])
+games[1] = "Roblox"
+games.append("Cyberpunk 2077")
+
+print(games)
+
+for i in range(5):
+    print(games[i])
+
