@@ -31,5 +31,21 @@ genres.discard("Action") #Fungsinya sama kayak remove, bedanya kalau discard kal
 print(genres)
 print()
 
-#
+# Dictionary
+game = {
+    "name": "The Last of Us",
+    "release_year": 2019,
+    "sales": 45000,
+    "is_popular": True
+}
 
+print(game["name"])
+print(game["sales"])
+
+game["developer"] = "Naughty Dog"
+
+print(game)
+print(game.get("name"))
+print(game.keys())
+print(game.values())
+print(game.items())
