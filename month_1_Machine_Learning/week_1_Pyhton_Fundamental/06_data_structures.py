@@ -64,6 +64,11 @@ for i in range(5):
 
 print()
 
+for game in games:
+    print(game)
+
+print()
+
 # Latihan Tuple dan Set
 pemrograman = ("Go", "Java", "Python")
 pemrograman2 = {"Python", "Go", "Java", "Python", "Go"}
@@ -73,13 +78,13 @@ print(pemrograman2)
 # Latihan Dictionary
 student = {
     "name": "Praja Wijaya",
-    "Major": "Teknik Elektro",
-    "Semester": 1,
-    "Gpa": 4.00
+    "major": "Teknik Elektro",
+    "semester": 1,
+    "gpa": 4.00
 }
 
 print(student["name"])
-student["Gpa"] = 3.60
-student["University"] = "Universitas Negeri Malang"
+student["gpa"] = 3.60
+student["university"] = "Universitas Negeri Malang"
 print(student)
 
