@@ -70,4 +70,16 @@ pemrograman2 = {"Python", "Go", "Java", "Python", "Go"}
 print(pemrograman)
 print(pemrograman2)
 
+# Latihan Dictionary
+student = {
+    "name": "Praja Wijaya",
+    "Major": "Teknik Elektro",
+    "Semester": 1,
+    "Gpa": 4.00
+}
+
+print(student["name"])
+student["Gpa"] = 3.60
+student["University"] = "Universitas Negeri Malang"
+print(student)
 
