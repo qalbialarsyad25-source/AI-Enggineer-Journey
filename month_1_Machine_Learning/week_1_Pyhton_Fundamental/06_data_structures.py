@@ -62,3 +62,12 @@ print(games)
 for i in range(5):
     print(games[i])
 
+print()
+
+# Latihan Tuple dan Set
+pemrograman = ("Go", "Java", "Python")
+pemrograman2 = {"Python", "Go", "Java", "Python", "Go"}
+print(pemrograman)
+print(pemrograman2)
+
+
