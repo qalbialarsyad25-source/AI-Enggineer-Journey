@@ -1,0 +1,35 @@
+# list
+
+games = ["Valo", "GTA", "The Last of Us", "Dota 2"]
+print(games)
+
+games[3] = "Silent Hill"
+games.append("Elden ring")
+games.remove("GTA")
+
+for i in range(4):
+    print(games[i])
+
+print()
+# Tuple, sama kayak list tapi dia bersifat immutable(gak bisa di manipulasi)
+
+coordinates = (10, 20, 30)
+
+for i in range(3):
+    print(coordinates[i])
+
+print()
+# Set
+
+genres = {"Action", "RPG", "Romance", "RPG"}
+
+print(genres)
+genres.add("Adventure")
+genres.remove("Action")
+genres.discard("Action") #Fungsinya sama kayak remove, bedanya kalau discard kalau data tidak ditemukan kode tetap jalan
+
+print(genres)
+print()
+
+#
+
