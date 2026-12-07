@@ -46,7 +46,6 @@ def greet():
 
 for i in range(2):
     greet()
-    i += 1
 
 def show_game5(name, release_year, sales):
     print(f"Name : {name}")
