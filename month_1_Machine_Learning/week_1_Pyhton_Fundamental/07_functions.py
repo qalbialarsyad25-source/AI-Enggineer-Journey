@@ -39,6 +39,16 @@ def show_game4(nama, tahun_rilis=2019):
 show_game4("The Last of Us")
 show_game4("The Last of Us Part II", 2022)
 
+# Memanggil Function dengan Function lain
+def calculate_sales(a, b):
+    return a + b
+
+def display_sales(total):
+    print(f"Total Sales: {total}")
+
+sales = calculate_sales(30, 20)
+display_sales(sales)
+
 # Latihan Function and Parameters
 
 def greet():
@@ -61,3 +71,4 @@ def calculate_sales(sales_na, sales_nu):
 total_sales = calculate_sales(33.5, 15.5)
 print(total_sales)
 print(calculate_sales(5, 5))
+
