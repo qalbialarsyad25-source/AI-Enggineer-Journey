@@ -48,3 +48,10 @@ for i in range(2):
     greet()
     i += 1
 
+def show_game5(name, release_year, sales):
+    print(f"Name : {name}")
+    print(f"Release Year : {release_year}")
+    print(f"Sales : {sales}")
+
+show_game5("The Last Of Us", 2022, 490000)
+
