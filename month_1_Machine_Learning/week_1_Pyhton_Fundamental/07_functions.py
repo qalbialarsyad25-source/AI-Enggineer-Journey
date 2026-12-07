@@ -19,3 +19,13 @@ def show_game3(nama, tahun, harga):
     print(f"Nama game {nama} rilis pada {tahun} dan memiliki harga {harga}")
 
 show_game3("The Last of Us", 2019, 450000)
+
+# Function with return
+
+def calculate_total(a, b):
+    result = a + b
+    return result
+
+total = calculate_total(30, 30)
+
+print(total)
