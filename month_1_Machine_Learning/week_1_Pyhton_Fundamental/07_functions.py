@@ -29,3 +29,12 @@ def calculate_total(a, b):
 total = calculate_total(30, 30)
 
 print(total)
+
+# Function with default parameter
+
+def show_game4(nama, tahun_rilis=2019):
+    print(f"Nama game yang anda mainkan adalah {nama}")
+    print(f"Rilis pada tahun {tahun_rilis}")
+
+show_game4("The Last of Us")
+show_game4("The Last of Us Part II", 2022)
