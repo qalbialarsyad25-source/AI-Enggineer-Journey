@@ -55,3 +55,9 @@ def show_game5(name, release_year, sales):
 
 show_game5("The Last Of Us", 2022, 490000)
 
+def calculate_sales(sales_na, sales_nu):
+    result = sales_na + sales_nu
+    return result
+
+total_sales = calculate_sales(33.5, 15.5)
+print(total_sales)
