@@ -12,3 +12,10 @@ def show_game2(name):
 show_game2("Elden Ring Nightreign")
 show_game2("Red Redemption 2")
 show_game2("The Last of Us")
+
+# Functions dengan banyak parameter
+
+def show_game3(nama, tahun, harga):
+    print(f"Nama game {nama} rilis pada {tahun} dan memiliki harga {harga}")
+
+show_game3("The Last of Us", 2019, 450000)
