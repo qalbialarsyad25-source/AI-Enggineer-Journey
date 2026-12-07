@@ -61,3 +61,4 @@ def calculate_sales(sales_na, sales_nu):
 
 total_sales = calculate_sales(33.5, 15.5)
 print(total_sales)
+print(calculate_sales(5, 5))
