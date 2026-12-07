@@ -38,3 +38,13 @@ def show_game4(nama, tahun_rilis=2019):
 
 show_game4("The Last of Us")
 show_game4("The Last of Us Part II", 2022)
+
+# Latihan Function and Parameters
+
+def greet():
+    print(f"Welcome to python programming")
+
+for i in range(2):
+    greet()
+    i += 1
+
