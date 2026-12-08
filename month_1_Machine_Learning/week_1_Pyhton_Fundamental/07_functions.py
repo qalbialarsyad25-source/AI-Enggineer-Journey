@@ -49,6 +49,17 @@ def display_sales(total):
 sales = calculate_sales(30, 20)
 display_sales(sales)
 
+# Latihan Call function dengan function lain
+
+def nama_game(nama):
+    return nama
+
+def display_nama(display_nama):
+    print(f"Game yang sedang anda mainkan {display_nama}")
+
+nama = nama_game("The Last Of Us")
+display_nama(nama)
+
 # Latihan Function and Parameters
 
 def greet():
