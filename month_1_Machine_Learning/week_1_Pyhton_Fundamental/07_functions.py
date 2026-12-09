@@ -60,6 +60,15 @@ def display_nama(display_nama):
 nama = nama_game("The Last Of Us")
 display_nama(nama)
 
+def nama_game2(nama, tahun):
+    return f"Game Steam {nama}, tahun {tahun}"
+
+def display_nama2(display_nama):
+    print(f"Game yang sedang anda mainkan {display_nama}")
+
+nama = nama_game2("The Last Of Us", 2019)
+display_nama2(nama)
+
 # Latihan Function and Parameters
 
 def greet():
